@@ -1,0 +1,27 @@
+{
+    "books":[
+        {
+            "id":"1",
+            "author":"A B C Folkin",
+            "genre":"Fantassy",
+            "price":"12.99",
+            "Publisher":"Raghab Das"
+        },
+        {
+            "id":"2",
+            "author":"D E F Folkin",
+            "genre":"Fantassy",
+            "price":"12.99",
+            "Publisher":"Rishab"
+        },
+        {
+            "id":"3",
+            "author":"G H I Folkin",
+            "genre":"Fantassy",
+            "price":"12.99",
+            "Publisher":"Diya S"
+        }
+    ]
+    
+    
+}
