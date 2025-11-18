@@ -1,0 +1,222 @@
+[
+    {
+        "id": "1",
+        "name": "Aarav",
+        "surname": "Patil",
+        "email": "aarav.patil@example.com",
+        "issueBook": "Data Structures",
+        "issueBookDate": "2025-01-12",
+        "returnDate": "2025-01-19",
+        "substractionType": "None",
+        "substractionDate": ""
+    },
+    {
+        "id": "2",
+        "name": "Riya",
+        "surname": "Sharma",
+        "email": "riya.sharma@example.com",
+        "issueBook": "Core Java",
+        "issueBookDate": "2025-01-10",
+        "returnDate": "2025-01-17",
+        "substractionType": "Penalty",
+        "substractionDate": "2025-01-18"
+    },
+    {
+        "id": "3",
+        "name": "Vivaan",
+        "surname": "Kumar",
+        "email": "vivaan.kumar@example.com",
+        "issueBook": "Algorithms",
+        "issueBookDate": "2025-01-08",
+        "returnDate": "2025-01-15",
+        "substractionType": "None",
+        "substractionDate": ""
+    },
+    {
+        "id": "4",
+        "name": "Anaya",
+        "surname": "Singh",
+        "email": "anaya.singh@example.com",
+        "issueBook": "DBMS",
+        "issueBookDate": "2025-01-14",
+        "returnDate": "2025-01-21",
+        "substractionType": "Penalty",
+        "substractionDate": "2025-01-22"
+    },
+    {
+        "id": "5",
+        "name": "Ishaan",
+        "surname": "Deshmukh",
+        "email": "ishaan.deshmukh@example.com",
+        "issueBook": "Computer Networks",
+        "issueBookDate": "2025-01-11",
+        "returnDate": "2025-01-18",
+        "substractionType": "None",
+        "substractionDate": ""
+    },
+    {
+        "id": "6",
+        "name": "Sara",
+        "surname": "Khan",
+        "email": "sara.khan@example.com",
+        "issueBook": "Operating Systems",
+        "issueBookDate": "2025-01-05",
+        "returnDate": "2025-01-12",
+        "substractionType": "Penalty",
+        "substractionDate": "2025-01-13"
+    },
+    {
+        "id": "7",
+        "name": "Aditya",
+        "surname": "Joshi",
+        "email": "aditya.joshi@example.com",
+        "issueBook": "Machine Learning",
+        "issueBookDate": "2025-01-02",
+        "returnDate": "2025-01-09",
+        "substractionType": "None",
+        "substractionDate": ""
+    },
+    {
+        "id": "8",
+        "name": "Meera",
+        "surname": "Nair",
+        "email": "meera.nair@example.com",
+        "issueBook": "Web Development",
+        "issueBookDate": "2025-01-16",
+        "returnDate": "2025-01-23",
+        "substractionType": "None",
+        "substractionDate": ""
+    },
+    {
+        "id": "9",
+        "name": "Kabir",
+        "surname": "Gupta",
+        "email": "kabir.gupta@example.com",
+        "issueBook": "Python Programming",
+        "issueBookDate": "2025-01-03",
+        "returnDate": "2025-01-10",
+        "substractionType": "Penalty",
+        "substractionDate": "2025-01-11"
+    },
+    {
+        "id": "10",
+        "name": "Tara",
+        "surname": "Iyer",
+        "email": "tara.iyer@example.com",
+        "issueBook": "Artificial Intelligence",
+        "issueBookDate": "2025-01-06",
+        "returnDate": "2025-01-13",
+        "substractionType": "None",
+        "substractionDate": ""
+    },
+    {
+        "id": "11",
+        "name": "Rohan",
+        "surname": "Chavan",
+        "email": "rohan.chavan@example.com",
+        "issueBook": "C Programming",
+        "issueBookDate": "2025-01-01",
+        "returnDate": "2025-01-08",
+        "substractionType": "Penalty",
+        "substractionDate": "2025-01-09"
+    },
+    {
+        "id": "12",
+        "name": "Nisha",
+        "surname": "Verma",
+        "email": "nisha.verma@example.com",
+        "issueBook": "JavaScript Guide",
+        "issueBookDate": "2025-01-09",
+        "returnDate": "2025-01-16",
+        "substractionType": "None",
+        "substractionDate": ""
+    },
+    {
+        "id": "13",
+        "name": "Kunal",
+        "surname": "Rathod",
+        "email": "kunal.rathod@example.com",
+        "issueBook": "Digital Electronics",
+        "issueBookDate": "2025-01-04",
+        "returnDate": "2025-01-11",
+        "substractionType": "None",
+        "substractionDate": ""
+    },
+    {
+        "id": "14",
+        "name": "Sneha",
+        "surname": "Salunkhe",
+        "email": "sneha.salunkhe@example.com",
+        "issueBook": "Software Engineering",
+        "issueBookDate": "2025-01-07",
+        "returnDate": "2025-01-14",
+        "substractionType": "Penalty",
+        "substractionDate": "2025-01-15"
+    },
+    {
+        "id": "15",
+        "name": "Arjun",
+        "surname": "Jadhav",
+        "email": "arjun.jadhav@example.com",
+        "issueBook": "Linux Basics",
+        "issueBookDate": "2025-01-11",
+        "returnDate": "2025-01-18",
+        "substractionType": "None",
+        "substractionDate": ""
+    },
+    {
+        "id": "16",
+        "name": "Pooja",
+        "surname": "Thakur",
+        "email": "pooja.thakur@example.com",
+        "issueBook": "Cloud Computing",
+        "issueBookDate": "2025-01-13",
+        "returnDate": "2025-01-20",
+        "substractionType": "None",
+        "substractionDate": ""
+    },
+    {
+        "id": "17",
+        "name": "Dev",
+        "surname": "Mehta",
+        "email": "dev.mehta@example.com",
+        "issueBook": "Big Data",
+        "issueBookDate": "2025-01-15",
+        "returnDate": "2025-01-22",
+        "substractionType": "Penalty",
+        "substractionDate": "2025-01-23"
+    },
+    {
+        "id": "18",
+        "name": "Khushi",
+        "surname": "Bhandari",
+        "email": "khushi.bhandari@example.com",
+        "issueBook": "Cyber Security",
+        "issueBookDate": "2025-01-09",
+        "returnDate": "2025-01-16",
+        "substractionType": "None",
+        "substractionDate": ""
+    },
+    {
+        "id": "19",
+        "name": "Om",
+        "surname": "Chatterjee",
+        "email": "om.chatterjee@example.com",
+        "issueBook": "Compiler Design",
+        "issueBookDate": "2025-01-12",
+        "returnDate": "2025-01-19",
+        "substractionType": "Penalty",
+        "substractionDate": "2025-01-20"
+    },
+    {
+        "id": "20",
+        "name": "Aditi",
+        "surname": "Kulkarni",
+        "email": "aditi.kulkarni@example.com",
+        "issueBook": "Computer Graphics",
+        "issueBookDate": "2025-01-03",
+        "returnDate": "2025-01-10",
+        "substractionType": "None",
+        "substractionDate": ""
+    }
+]

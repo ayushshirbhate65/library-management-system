@@ -1,27 +1,104 @@
 {
-    "books":[
+    "books": [
         {
-            "id":"1",
-            "author":"A B C Folkin",
-            "genre":"Fantassy",
-            "price":"12.99",
-            "Publisher":"Raghab Das"
+            "id": "1",
+            "title": "The Great Gatsby",
+            "author": "F. Scott Fitzgerald",
+            "genre": "Classic Literature",
+            "price": "10.99",
+            "publisher": "Charles Scribner's Sons",
+            "publishedYear": 1925,
+            "isbn": "9780743273565"
         },
         {
-            "id":"2",
-            "author":"D E F Folkin",
-            "genre":"Fantassy",
-            "price":"12.99",
-            "Publisher":"Rishab"
+            "id": "2",
+            "title": "To Kill a Mockingbird",
+            "author": "Harper Lee",
+            "genre": "Classic Fiction",
+            "price": "12.50",
+            "publisher": "J.B. Lippincott & Co.",
+            "publishedYear": 1960,
+            "isbn": "9780060935467"
         },
         {
-            "id":"3",
-            "author":"G H I Folkin",
-            "genre":"Fantassy",
-            "price":"12.99",
-            "Publisher":"Diya S"
+            "id": "3",
+            "title": "1984",
+            "author": "George Orwell",
+            "genre": "Dystopian Fiction",
+            "price": "14.00",
+            "publisher": "Secker & Warburg",
+            "publishedYear": 1949,
+            "isbn": "9780451524935"
+        },
+        {
+            "id": "4",
+            "title": "The Alchemist",
+            "author": "Paulo Coelho",
+            "genre": "Fiction",
+            "price": "11.25",
+            "publisher": "HarperCollins",
+            "publishedYear": 1988,
+            "isbn": "9780062315007"
+        },
+        {
+            "id": "5",
+            "title": "Harry Potter and the Sorcerer's Stone",
+            "author": "J.K. Rowling",
+            "genre": "Fantasy",
+            "price": "15.99",
+            "publisher": "Bloomsbury",
+            "publishedYear": 1997,
+            "isbn": "9780439708180"
+        },
+        {
+            "id": "6",
+            "title": "The Hobbit",
+            "author": "J.R.R. Tolkien",
+            "genre": "Fantasy",
+            "price": "13.50",
+            "publisher": "George Allen & Unwin",
+            "publishedYear": 1937,
+            "isbn": "9780547928227"
+        },
+        {
+            "id": "7",
+            "title": "Pride and Prejudice",
+            "author": "Jane Austen",
+            "genre": "Romance / Classic",
+            "price": "9.99",
+            "publisher": "T. Egerton",
+            "publishedYear": 1813,
+            "isbn": "9781503290563"
+        },
+        {
+            "id": "8",
+            "title": "The Catcher in the Rye",
+            "author": "J.D. Salinger",
+            "genre": "Classic Fiction",
+            "price": "10.49",
+            "publisher": "Little, Brown and Company",
+            "publishedYear": 1951,
+            "isbn": "9780316769488"
+        },
+        {
+            "id": "9",
+            "title": "The Lord of the Rings",
+            "author": "J.R.R. Tolkien",
+            "genre": "Fantasy",
+            "price": "25.00",
+            "publisher": "George Allen & Unwin",
+            "publishedYear": 1954,
+            "isbn": "9780618640157"
+        },
+        {
+            "id": "10",
+            "title": "The Da Vinci Code",
+            "author": "Dan Brown",
+            "genre": "Thriller / Mystery",
+            "price": "16.75",
+            "publisher": "Doubleday",
+            "publishedYear": 2003,
+            "isbn": "9780307474278"
         }
     ]
-    
-    
 }
